@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10121e">
+<title>Biscuit — A very good dog for Minecraft Java</title>
+<meta name="description" content="Meet Biscuit, the talking dog who finds you in Minecraft Java 1.20.1. Play fetch, keep him happy, and watch those eyes after dark. Free Forge mod.">
+<meta property="og:title" content="Biscuit · A very good dog. Usually.">
+<meta property="og:description" content="Meet the talking dog with a spooky side. Free for Minecraft Java 1.20.1 with Forge.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joshsaintjacque.github.io/biscuit-mod/">
+<meta property="og:image" content="https://joshsaintjacque.github.io/biscuit-mod/share.png">
+<meta property="og:image:alt" content="Golden pixel-art Biscuit sitting in a twilight forest under a red heart.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main">
+<a href="#home" class="brand"><img src="icon.svg" width="38" height="30" alt=""> Biscuit</a>
+<a href="#film">Gameplay</a><a class="extra" href="#pack">Recipes</a><a href="#install">Install</a>
+<button id="share" hidden>Share</button></nav></header>
+<main id="main">
+<section id="home">
+<div class="scene" aria-hidden="true"><div class="dog"></div><svg class="heart" viewBox="0 0 11 10" shape-rendering="crispEdges"><path fill="#38172a" d="M1 0h3v1h1v1h1V1h1V0h3v1h1v4h-1v1H9v1H8v1H7v1H6v1H5V9H4V8H3V7H2V6H1V5H0V1h1z"/><path fill="#fa4655" d="M1 1h3v1h1v1h1V2h1V1h3v4H9v1H8v1H7v1H6v1H5V8H4V7H3V6H2V5H1z"/><path fill="#ffdad2" d="M2 2h2v1H3v1H2z"/></svg></div>
+<div class="wrap intro">
+<div class="copy">
+<div class="label">Minecraft Java 1.20.1 <b>✦</b> Forge</div>
+<h1><img src="title.svg" alt="Biscuit"></h1>
+<h2 id="tag" aria-live="polite">A very good dog. Usually.</h2>
+<p>He finds you in your world, answers when you talk, and loves his squeaky toy. Leave him alone too long and he starts watching you.</p>
+<div class="actions"><a class="btn" href="biscuit-1.0.1.jar" download>Download Biscuit</a><a class="play" href="#film"><span aria-hidden="true">▶</span> Watch gameplay</a></div>
+<small>Free · v1.0.1 · 4.9 MB JAR &nbsp; <a href="#install">How to install</a></small>
+</div>
+<button id="switch" hidden aria-pressed="false">See him at night</button>
+</div>
+</section>
+<section class="wrap block" id="film">
+<div><div class="label">In the game</div>
+<h2>Try saying <br>“Good boy!”</h2>
+<p>Press <kbd>T</kbd> to chat nearby. Ask for a joke, tell him to sit, or invite him to play fetch. His answers change with his mood.</p>
+<p>On a Mac, press <kbd>Y</kbd> to speak. Read <a href="#voice">how voice works</a> before using it in multiplayer.</p>
+</div>
+<figure>
+<video controls playsinline preload="none" poster="hello.jpg" aria-label="Biscuit in action, silent with on-screen captions" aria-describedby="description" src="biscuit.mp4"></video>
+<figcaption>30 seconds · Silent, captioned demo · Earlier textures</figcaption>
+<details><summary>Video description</summary><p id="description">A golden dog runs up to a player. He answers chat, droops when sad and glares when angry. A red toy gets him jumping. After dark, two white eyes stare back. A Golden Bone brings the happy dog back.</p></details>
+</figure></section>
+<section class="wrap" id="moods" aria-label="Gameplay screenshots from Biscuit 1.0.1">
+<figure><a href="sad.jpg"><img src="sad.jpg" alt="A sad Biscuit stands on the grass with tears in his eyes."></a><figcaption>When he needs attention</figcaption></figure>
+<figure><a href="night.jpg"><img src="night.jpg" alt="Biscuit watching with glowing eyes among the lanterns."></a><figcaption>When the sun goes down</figcaption></figure>
+<figure><a href="better.jpg"><img src="better.jpg" alt="A red heart floats above a happy Biscuit."></a><figcaption>Back to his happy self</figcaption></figure>
+</section>
+<section class="wrap block" id="pack">
+<div><div class="label">Crafting guide</div><h2>Pack for a <br>long night.</h2><p>Right-click Biscuit with an empty hand to pet him. If he starts following you a little too closely, check <code>/biscuit status</code>.</p></div>
+<div class="items">
+<div><img src="biscuit_treat.png" alt=""><div><h3>Biscuit Treats</h3><p>Mix two wheat and one bone meal for four treats. Give him one to cheer him up.</p></div></div>
+<div><img src="squeaky_toy.png" alt=""><div><h3>Squeaky Toy</h3><p>Combine any wool with a slimeball. Use it on Biscuit and watch him zoom.</p></div></div>
+<div><img src="golden_bone.png" alt=""><div><h3>Golden Bone</h3><p>Surround a bone with eight gold ingots. Give it to Biscuit to bring back his friendly self.</p></div></div>
+</div></section>
+<section id="install"><div class="wrap block">
+<div><div class="label">Biscuit 1.0.1</div><h2>Bring him home.</h2>
+<p>For Minecraft Java Edition 1.20.1 with Forge 47.4.22. Voice features are Mac-only.</p>
+<a class="btn" download href="biscuit-1.0.1.jar">Download Biscuit</a><small>4.9 MB JAR · <a href="SHA256SUMS.txt">SHA-256 checksum</a></small></div>
+<div><ol>
+<li>Back up your world. Run Java Edition 1.20.1 once, close the game, then install the <a href="https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html">Forge 47.4.22 client</a>.</li>
+<li>Put <code>biscuit-1.0.1.jar</code> in the Forge profile’s <code>mods</code> folder. Keep the JAR intact and remove any older Biscuit JAR.</li>
+<li>Launch the Forge profile and join a world. Give Biscuit about 30 seconds to find you, then type “Hi Biscuit!”</li>
+</ol>
+<details><summary>Where is my mods folder?</summary><p>Use the folder icon beside your Forge installation in the launcher. Open or create <code>mods</code> there. On a default Mac install, use Finder’s Go to Folder and paste <code>~/Library/Application Support/minecraft/mods</code>.</p></details>
+<details id="voice"><summary>What happens when I press Y?</summary><p>On Mac, the first use downloads an English speech model from Alpha Cephei (about 40 MB). Allow microphone access to speak. Press Y again to stop early. Vosk processes the audio on your Mac. In multiplayer, the game server receives the recognized text and shows it to players within 48 blocks. Use T for regular text chat.</p></details>
+<details><summary>Can I turn down the scares?</summary><p>Biscuit can stalk and chase you. A catch triggers a jump scare with no chase damage by default. With the game closed, set <code>jumpscares = false</code> in <code>config/biscuit-client.toml</code>. Set <code>allowHunting = false</code> in <code>config/biscuit-common.toml</code> to disable chases. Spooky behavior can still occur.</p></details>
+<details><summary>Does it work on a server?</summary><p>Use the same mod version on the Forge server and each player’s client. The mod is designed around one shared Biscuit. The Verity mod is optional.</p></details>
+</div></div></section>
+</main>
+<footer class="wrap"><span><a href="https://github.com/joshsaintjacque/biscuit-mod">Biscuit Team</a> · All rights reserved</span><span>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span></footer>
+<script>
+const toggle=document.getElementById('switch'),tag=document.getElementById('tag'),home=document.getElementById('home'),share=document.getElementById('share');
+toggle.hidden=false;
+toggle.onclick=()=>{const night=home.classList.toggle('night');toggle.setAttribute('aria-pressed',String(night));toggle.textContent=night?'Bring back daylight':'See him at night';tag.textContent=night?'He stopped blinking.':'A very good dog. Usually.'};
+if(location.protocol==='https:'){
+ share.hidden=false;
+ share.onclick=async()=>{const url=location.href.split('#')[0];try{if(navigator.share){await navigator.share({title:'Meet Biscuit',url});return}await navigator.clipboard.writeText(url);share.textContent='Copied!';setTimeout(()=>share.textContent='Share',2500)}catch(e){if(e.name!=='AbortError')prompt('Copy the Biscuit link',url)}}
+}
+function reveal(){if(location.hash==='#voice')document.getElementById('voice').open=true}
+addEventListener('hashchange',reveal);reveal();
+</script>
+</body></html>
